@@ -1,0 +1,19 @@
+STANDARD TERMS OF USE (EULA)
+
+1. Scope of License: The license granted to you for this Application is limited to a non-transferable license to use the Application on any Apple-branded products that you own or control and as permitted by the Usage Rules set forth in the Apple Media Services Terms and Conditions.
+
+2. Maintenance and Support: The Developer is solely responsible for providing any maintenance and support services with respect to this Application. Apple has no obligation whatsoever to furnish any maintenance and support services with respect to the Application.
+
+3. External Services: The Application may enable access to developer's or third-party services and websites. Use of the Services requires Internet access and requires you to accept additional terms.
+
+4. Privacy: The developer may use your information in accordance with its privacy policy, which is available at: https://nguyenheu.github.io/nguyenheu-app-legal/apps/voxa-ai/privacy-policy.html
+
+5. Auto-Renewable Subscriptions:
+- Payment will be charged to your Apple ID account at confirmation of purchase.
+- Subscription automatically renews unless it is canceled at least 24 hours before the end of the current period.
+- Your account will be charged for renewal within 24 hours prior to the end of the current period.
+- You can manage and cancel your subscriptions by going to your account settings on the App Store after purchase.
+
+6. Termination: The license is effective until terminated by you or the developer. Your rights under this license will terminate automatically without notice from the developer if you fail to comply with any term(s) of this license.
+
+7. Warranty & Limitation of Liability: The Application is provided "as is" without warranty of any kind. In no event shall the developer be liable for personal injury or any incidental, special, indirect, or consequential damages whatsoever.
