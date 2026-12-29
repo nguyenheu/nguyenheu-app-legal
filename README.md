@@ -10,6 +10,7 @@ Public privacy, terms, and support pages for apps published by the personal deve
 | --- | --- | --- | --- |
 | Cueva | <https://nguyenheu.github.io/nguyenheu-app-legal/apps/cueva/privacy-policy.html> | <https://nguyenheu.github.io/nguyenheu-app-legal/apps/cueva/support.html> | [Apple Standard EULA](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) |
 | VOXA AI | <https://nguyenheu.github.io/nguyenheu-app-legal/apps/voxa-ai/privacy-policy.html> | <https://nguyenheu.github.io/nguyenheu-app-legal/apps/voxa-ai/support.html> | [Custom EULA snapshot](https://nguyenheu.github.io/nguyenheu-app-legal/terms/voxa-ai-eula.txt) |
+| Fresh Food AI | <https://nguyenheu.github.io/nguyenheu-app-legal/apps/freshfoodai/privacy-policy.html> | <https://nguyenheu.github.io/nguyenheu-app-legal/apps/freshfoodai/support.html> | [Apple Standard EULA](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) |
 
 Each app has its own policy and App Store privacy declaration. Reuse wording only when it describes the actual practices of every app that uses it. The VOXA custom EULA is also configured separately in App Store Connect; keep the ASC text aligned with the snapshot here.
 
